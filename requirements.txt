@@ -1,0 +1,8 @@
+requirements
+
+QuTip
+Scipy
+Numpy
+Matplotlib
+Itertools
+Tqdm
